@@ -13,7 +13,7 @@ const services = [
 { id:1,
   title: "Design & Construction Services", desc:"Turning your unique visions into precise, functional blueprints and executing end-to-end structural construction with expert project management and strict safety oversight across all scales.", icon:<LuLayoutGrid className='w-6 h-6 text-slate-700'/>},
 { id:2,
-  title: "ICT", desc:"Providing cutting-edge technology infrastructure, network installations, and digital solutions to keep your business securely connected and digitally optimized.", icon:<LuCpu className='w-6 h-6 text-slate-700'/>},
+  title: "ICT", desc:"Providing cutting-edge technology infrastructure, network installations, and digital solutions to  keep your business securely connected and digitally optimized.", icon:<LuCpu className='w-6 h-6 text-slate-700'/>},
 { id:3,
   title: "Consultancy", desc:"Offering expert technical guidance, strategic planning, and professional assessments to steer your multi-industry projects toward complete success.", icon:<LuLightbulb className='w-6 h-6 text-slate-700'/>},
 { id:4,
@@ -44,8 +44,8 @@ const About = () =>{
      </div>
       <div className="mb-10"></div>
       <h2 className="text-2xl text-center font-bold text-[1a1a2e] mb-4">Our Story & Introduction</h2>
-      <p className="text-gray-600 text-center leading-relaxed mb-4 ">Glaring View Concepts Limited ( GVC ) is a Nigerian-based construction, engineering, and technology company registered under RC: 1906191, with its office at plot 27, Emmaunel Iwu Anyanwa Street, Wuye District, Abuja, and a branch office in maiduguri </p>
-      <p className="text-gray-600 text-center leading-relaxed">GVC was establish by a team of experienced professionals with a shared vision - to deliver world-class construction, engineering, and corporate solutions that stand the test of time. from commercial landmarks to bespoke residential and institution projects, we bring technical expertise, innovation, and integrity to every engagement</p>
+      <p className="text-gray-600 text-center leading-relaxed mb-4 ">Glaring View Concepts Limited ( GVC ) is a Nigerian-based construction, engineering, and technology company registered under RC: 1906191, with its office at plot 27, Emmanuel Iwu Anyanwa Street, Wuye District, Abuja, and a branch office in maiduguri </p>
+      <p className="text-gray-600 text-center leading-relaxed">GVC was establish by a team of experienced professionals with a shared vision - to deliver world-class construction, engineering, and corporate solutions that stand the test of time. From commercial landmarks to bespoke residential and institution projects, we bring technical expertise, innovation, and integrity to every engagement</p>
       <div className="w-full h-[2px] bg-gradient-to-r from-red-600 to-orange-400 mt-8"></div>
       </motion.div>
       <div className="mb-5 " ></div>
